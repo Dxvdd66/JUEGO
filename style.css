@@ -1,0 +1,76 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+text-align: center;
+margin: 0;
+padding: 20px;
+}
+
+.container {
+max-width: 800px;
+margin: auto;
+}
+
+h1 {
+color: #333;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 15px;
+margin-top: 20px;
+}
+
+.card {
+background-color: #fff;
+padding: 20px;
+border-radius: 8px;
+cursor: pointer;
+border: 2px solid #ddd;
+transition: 0.3s;
+}
+
+.card:hover {
+background-color: #e0f7fa;
+}
+
+.card.correct {
+background-color: #a5d6a7;
+border-color: green;
+}
+
+.card.wrong {
+background-color: #ef9a9a;
+border-color: red;
+}
+
+#score {
+font-size: 18px;
+margin-top: 10px;
+color: #555;
+}
+
+button {
+margin-top: 20px;
+padding: 10px 15px;
+font-size: 16px;
+}
+
+.feedback {
+margin-top: 10px;
+font-size: 14px;
+color: #333;
+background-color: #f0f0f0;
+padding: 8px;
+border-radius: 6px;
+border-left: 4px solid #2196F3;
+}
+.card.correct .feedback {
+  border-left-color: green;
+}
+.card.wrong .feedback {
+border-left-color: red;
+}
+
+
